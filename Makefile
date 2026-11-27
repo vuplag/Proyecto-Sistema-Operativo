@@ -158,6 +158,7 @@ UPROGS=\
 	$U/_find\
 	$U/_primes\
 	$U/_test_threads\
+	$U/_cowtest\
     
 
 fs.img: mkfs/mkfs README $(UPROGS)
